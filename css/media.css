@@ -1,0 +1,237 @@
+@charset "utf-8";
+
+@media screen and (max-width: 800px) {
+/*Menu*/
+    .menu {
+        display: none;
+    }
+
+    #btn-fechar {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 10px;
+        cursor: pointer;
+        color: white;
+        z-index: 1001;
+        display: block;
+    }
+
+    .secoes {
+        display: none;
+    }
+    
+    #navbar {
+        position: fixed;
+        top: -100%;          /* escondido lá em cima */
+        left: 0;
+        width: 100%;
+        background: #013029;
+        padding: 40px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        transition: top 0.5s ease;   /* suavidade top */
+        z-index: 999;
+    }
+
+    #navbar.active {
+        top: 0; /* abre */
+    }
+
+    /* Ícone hambúrguer aparece */
+    #icone {
+        display: block;
+        font-size: 40px;
+        cursor: pointer;
+        z-index: 1000;
+        color: white;
+    }
+
+    .topo-mobile {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: #013029;
+    padding: 10px 20px;
+}
+
+/* Ajuste da logo */
+    .logo-mobile img {
+    height: 40px;
+    width: auto;
+    }
+
+
+    /* Esconder menu desktop */
+    .elementos-menu {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    header .logo-menu {
+        margin-bottom: 20px;
+    }
+}
+
+    .carrosel {
+        height: 95vh;
+    }
+
+    .pontos-troca {
+        display: none;
+    }
+
+    .hero-texto p,
+    .hero-texto h1,
+    .hero-texto h2 {
+        font-size: 28px;
+    }
+
+/*Feedback*/
+    .header-formulario h1 {
+        text-align: center;
+    }
+
+    .bolinhas2 {
+        margin-right: 1rem;
+    }
+
+    .bolinhas1 {
+        margin-left: 1rem;
+    }
+
+/*Comentários*/
+    .header-comentarios h1{
+        text-align: center;
+    }
+    .container-avaliacoes {
+        max-width: 100%;
+        margin: 1px;
+    }
+
+/*servicos*/
+
+    .card-servicos {
+        margin: 10px;
+    }
+
+/*novidades*/
+@media screen and (max-width: 767px) {
+
+  /* Aumenta o espaço entre os cards */
+.noticias-secao {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    margin: 10px;
+}
+
+.bloco-link {
+    text-decoration: none !important;
+}
+
+.bloco-link * {
+    text-decoration: none !important;
+}
+
+.bloco-link:focus,
+.bloco-link:active {
+    outline: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.bloco-noticia:focus,
+.bloco-noticia:active {
+    outline: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+a:focus,
+a:active {
+    outline: none !important;
+}
+
+.bloco-noticia:active { transform: scale(0.97); }
+
+  /* LINK */
+  .bloco-link {
+    display: block !important;
+  }
+
+  /* CARD */
+  .bloco-noticia {
+    flex-direction: column !important;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    background-color: #004c46;
+    border-radius: 10px;
+    padding: 0;
+    gap: 0; /* remove espaçamento interno */
+    text-decoration: none;
+  }
+
+  /* IMAGEM */
+  .bloco-noticia img {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+  }
+
+  /* TEXTO ABAIXO DA IMAGEM (IMPORTANTE) */
+  .overlay {
+    position: relative !important;
+    inset: unset !important;
+    background: #004c46 !important;
+    padding: 25px !important;
+    text-align: left;
+    margin-top: 0;
+  }
+
+  /* TEXTOS */
+  .conteudo-texto h2 {
+    font-size: 1.4rem;
+    margin: 0;
+  }
+
+  .conteudo-texto h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+  }
+
+  .conteudo-texto p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  /* REMOVE INVERTIDO */
+  .bloco-link:nth-child(even) .bloco-noticia {
+    flex-direction: column !important;
+    background-color: #004c46 !important;
+    color: #fff !important;  }
+
+  .bloco-link:nth-child(even) .overlay {
+    background-color: #004c46 !important;
+    color: #fff !important;
+    padding: 25px !important;
+  }
+
+  .bloco-link:nth-child(even) img {
+    border: none !important;
+  }
+}
+
+    @media screen and (min-width: 768px) {
+
+    .hero-texto p,
+    .hero-texto h1,
+    .hero-texto h2 {
+        font-size: 56px;
+    }
+
+}
