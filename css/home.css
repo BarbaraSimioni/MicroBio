@@ -525,7 +525,7 @@ html {
     justify-content: center;
     align-items: center;
     gap: 60px;
-
+    margin: 20px;
 }
 
 .bloco-noticia {
