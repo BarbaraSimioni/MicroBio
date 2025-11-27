@@ -4,7 +4,7 @@ window.addEventListener("load", () => {
 
   setTimeout(() => {
     loading.style.display = "none";
-  }, 1000); // tempo da transição
+  }, 2000); // tempo da transição
 });
 
 const menuToggle = document.querySelector('.menu-toggle');
@@ -299,7 +299,7 @@ fetch(urlNoticias)
 (function() {
   const linhas = document.querySelector('.linhas');
   if (!linhas) return;
-  const DELAY = 1000;
+  const DELAY = 2000;
   setTimeout(() => {
     const observer = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {
